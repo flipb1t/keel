@@ -1,0 +1,29 @@
+{
+  "name": "keel",
+  "description": "keel (quilha): keeps an AI coding agent on course. Workflow, when to stop, load limits for the agent, gates, memory and model roles. English and Brazilian Portuguese editions.",
+  "owner": {
+    "name": "keel contributors"
+  },
+  "plugins": [
+    {
+      "name": "keel",
+      "source": "./plugins/keel",
+      "description": "Work standard for AI agents on software projects (English): workflow, backpressure on the agent's work, load limits, gates, memory and model roles.",
+      "version": "0.1.0",
+      "author": {"name": "keel contributors"},
+      "license": "MIT",
+      "category": "development",
+      "keywords": ["agents", "workflow", "backpressure", "spec-driven", "tdd"]
+    },
+    {
+      "name": "keel-pt",
+      "source": "./plugins/keel-pt",
+      "description": "Padrão de trabalho para agentes de IA em projetos de software (Português do Brasil): fluxo, backpressure do trabalho do agente, limite de carga, gates, memória e papéis por modelo.",
+      "version": "0.1.0",
+      "author": {"name": "keel contributors"},
+      "license": "MIT",
+      "category": "development",
+      "keywords": ["agentes", "fluxo", "backpressure", "spec-driven", "tdd"]
+    }
+  ]
+}

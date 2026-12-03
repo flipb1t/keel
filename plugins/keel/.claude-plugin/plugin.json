@@ -1,0 +1,8 @@
+{
+  "name": "keel",
+  "version": "0.1.0",
+  "description": "Work standard for AI agents on software projects: Research-to-Learn workflow, backpressure on the agent's work, load limits, gates, memory and model roles. English edition.",
+  "license": "MIT",
+  "author": {"name": "keel contributors"},
+  "keywords": ["agents", "workflow", "backpressure", "load-limits", "spec-driven", "tdd"]
+}
