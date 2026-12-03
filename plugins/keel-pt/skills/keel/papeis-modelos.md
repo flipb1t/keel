@@ -9,7 +9,7 @@ Regras de quem faz o quê em toda tarefa que muda algo: arquivos, código, confi
 Toda tarefa que muda algo começa em modo de plano (`/plan`), antes de qualquer edição de arquivo ou comando que altere algo. Isso vale para qualquer tipo de mudança, não só código.
 
 - O plano quebra o trabalho em fases e diz, para cada fase, qual papel e qual modelo executa.
-- Depois de o usuário aprovar o plano e antes de executar, pergunte com a ferramenta de pergunta (AskUserQuestion) quantas subsessões (ou subagentes) abrir em paralelo. A resposta 1 significa fazer tudo em sequência nesta sessão.
+- Depois do usuário aprovar o plano e antes de executar, pergunte com a ferramenta de pergunta (AskUserQuestion) quantas subsessões (ou subagentes) abrir em paralelo. A resposta 1 significa fazer tudo em sequência nesta sessão.
 - Exceção: perguntas e leituras que não mudam nada não precisam de plano. A exceção vale só enquanto nada é alterado. No primeiro passo que alteraria algo (editar ou criar arquivo, escrever script, rodar comando com efeito, ssh que grava, mudança em banco de dados), PARE e entre em `/plan` antes de fazer, mesmo no meio de uma investigação. Dentro do padrão keel, o plano aprovado da etapa Plano (ou a spec inline de mudança pequena) cumpre este passo; atualizar `.specs/STATE.md` não exige plano.
 - Investigação que exige mais do que poucas leituras vai para o Batedor (subagente do modelo mais leve abaixo do modelo-base, conforme a seção 3), não para o próprio Orquestrador.
 
@@ -44,7 +44,7 @@ Quando o Orquestrador ocupa também outro papel (Especialista ou Executor), ele 
 
 ## 4. Regras de conferência
 
-- A entrega só está pronta depois de o Orquestrador conferir o resultado (diff, testes, comandos), não só o relato do subagente.
+- A entrega só está pronta depois do Orquestrador conferir o resultado (diff, testes, comandos), não só o relato do subagente.
 - Quem escreveu não é o único a revisar: código escrito pelo Orquestrador ou pelo Especialista passa por revisão em subagente separado, com contexto limpo, no modelo do Especialista (ou no modelo-base, se não houver modelo acima de quem escreveu).
 - Um papel pode subir a tarefa para o modelo acima quando ela se mostrar mais difícil do que o previsto, mas nunca acima do modelo-base, e nunca descer uma tarefa de Especialista para o Executor.
 - Se a tarefa exigir mais do que o modelo-base comporta, avise o usuário e sugira um modelo mais forte; não troque sozinho.

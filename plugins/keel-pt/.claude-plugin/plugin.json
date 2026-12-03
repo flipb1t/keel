@@ -1,7 +1,7 @@
 {
   "name": "keel-pt",
   "version": "0.1.0",
-  "description": "Padrão de trabalho para agentes de IA em projetos de software: fluxo Research-to-Aprender, backpressure do trabalho do agente, limite de carga, gates, memória e papéis por modelo. Edição em Português do Brasil.",
+  "description": "Padrão de trabalho para agentes de IA em projetos de software: fluxo de Research a Aprender, backpressure do trabalho do agente, limite de carga, gates, memória e papéis por modelo. Edição em Português do Brasil.",
   "author": {"name": "keel contributors"},
   "license": "MIT",
   "keywords": ["agentes", "fluxo", "backpressure", "limite-de-carga", "spec-driven", "tdd"]

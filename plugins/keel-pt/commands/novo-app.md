@@ -17,7 +17,7 @@ FASE 2 — Fundação: proponha a stack mais simples (2 opções + recomendaçã
 as decisões como ADRs em `docs/adr/` (com a skill `create-adr`, se instalada) → crie esqueleto com lint, typecheck,
 testes (unit+integração), Playwright se houver tela, CI, `.env.example` → rode tudo e mostre a saída → registre as
 restrições do projeto em `CONSTRAINTS.md` (com `constraint-driven-development`, se instalada) → preencha `AGENTS.md`
-(≤200 linhas, a partir de o arquivo `template-AGENTS.md` da skill `keel` (carregue a skill `keel` se ainda não estiver carregada)) e `docs/arquitetura.md`, `docs/testes.md`, `docs/dominio.md`
+(≤200 linhas, a partir do arquivo `template-AGENTS.md` da skill `keel` (carregue a skill `keel` se ainda não estiver carregada)) e `docs/arquitetura.md`, `docs/testes.md`, `docs/dominio.md`
 → crie `.specs/ROADMAP.md`.
 
 FASE 3 — Para o 1º item do roadmap: subagente `pesquisador` → spec + plano + checks (com `tlc-spec-lean`, se

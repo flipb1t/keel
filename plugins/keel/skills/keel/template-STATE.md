@@ -1,12 +1,14 @@
 # STATE
 
-> Project state file (`.specs/STATE.md`). Keep it short; update at the end of each session with `/keel:handoff`.
+> Short project memory between sessions. Update it at the end of each session (`/keel:handoff`).
 
 ## Current state
 
 - Feature / branch:
-- Phase of the workflow:
-- Last green check (tests, lint, typecheck, build):
+- Last updated (date):
+- Summary in 2-3 lines:
+- Workflow phase:
+- Last green check (command + result):
 
 ## Decisions
 
@@ -16,8 +18,15 @@
 
 ## Pending decisions
 
-- (question, who must decide, what is blocked)
+- [ ] (question, options, who decides)
 
 ## Handoff
 
-(max. 25 lines: date, feature/branch, tasks done with commit hashes, in progress, EXACT NEXT STEP, blockers, key files to reread)
+> Max. 25 lines. Overwrite each session.
+
+- Date / feature / branch:
+- Done (with commit hashes):
+- In progress:
+- EXACT NEXT STEP:
+- Blockers / questions for the human:
+- Key files to reread:

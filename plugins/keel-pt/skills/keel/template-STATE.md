@@ -7,6 +7,8 @@
 - Feature/branch:
 - Última atualização (data):
 - Resumo em 2-3 linhas:
+- Fase do fluxo:
+- Último check verde (comando + resultado):
 
 ## Decisões
 

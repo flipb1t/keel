@@ -13,7 +13,7 @@
       "author": {"name": "keel contributors"},
       "license": "MIT",
       "category": "development",
-      "keywords": ["agents", "workflow", "backpressure", "spec-driven", "tdd"]
+      "keywords": ["agents", "workflow", "backpressure", "load-limits", "spec-driven", "tdd"]
     },
     {
       "name": "keel-pt",
@@ -23,7 +23,7 @@
       "author": {"name": "keel contributors"},
       "license": "MIT",
       "category": "development",
-      "keywords": ["agentes", "fluxo", "backpressure", "spec-driven", "tdd"]
+      "keywords": ["agentes", "fluxo", "backpressure", "limite-de-carga", "spec-driven", "tdd"]
     }
   ]
 }
